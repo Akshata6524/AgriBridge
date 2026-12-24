@@ -1,0 +1,12 @@
+*{box-sizing:border-box}body{margin:0;background:#f8f6f0;color:#222a26;font:15px/1.5 Inter,"Segoe UI",sans-serif}a{color:#1e4d36}h1{font-size:clamp(34px,6vw,64px);line-height:1.05;max-width:700px}
+.shell{display:flex;min-height:100vh}aside{width:230px;background:#14281e;padding:20px 12px;flex:none}aside a{display:flex;gap:10px;align-items:center;color:#cfdad3;text-decoration:none;padding:10px;border-radius:8px}aside a.on,aside a:hover{background:#1e4d36;color:#c5f26b}.logo{display:flex;gap:8px;align-items:center;font-weight:700;font-size:20px}
+main{flex:1;min-width:0;padding:24px}.demo{float:right;background:#c5f26b;padding:2px 10px;border-radius:20px;font-size:12px;font-weight:700}
+.card{background:#fff;border:1px solid #e6e2d8;border-radius:14px;padding:18px;margin:10px 0;box-shadow:0 4px 14px #14281e0d}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}.stats b{display:block;font-size:22px}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:12px}.soon{border-style:dashed;color:#55605a}
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}input,select,button,.btn{font:inherit;padding:9px 12px;border:1px solid #cfcabd;border-radius:8px;background:#fff}button{cursor:pointer}.btn{display:inline-flex;gap:8px;align-items:center;background:#1e4d36;color:#fff;text-decoration:none}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:8px;border-bottom:1px solid #eee;white-space:nowrap}th{text-transform:capitalize}
+.landing{min-height:100vh;background:#14281e;color:#f8f6f0;padding:24px 8vw}.landing nav{display:flex;justify-content:space-between}.landing a{color:#c5f26b}.landing section{padding-top:14vh}.landing .btn{background:#c5f26b;color:#14281e}
+.wizard{max-width:520px;margin:auto;padding:24px}progress{width:100%;accent-color:#1e4d36}form.card{display:grid;gap:12px}form label{display:grid}
+@media(max-width:700px){.shell{display:block}aside{width:auto;display:flex;overflow-x:auto;white-space:nowrap}main{padding:14px}.two{grid-template-columns:1fr}}
+.top{display:flex;gap:12px;justify-content:flex-end;align-items:center}.top .demo{float:none;margin-right:auto}.note{background:#fdf3d8;padding:10px;border-radius:8px}label{display:grid;gap:4px}label.row{display:flex;align-items:center}.action{text-decoration:none;font-weight:700}progress{width:100%}.landing label{display:none}
+@media print{aside,.top,button{display:none}}
+/* Desktop layout */
