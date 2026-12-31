@@ -1,0 +1,6 @@
+import React from 'react'
+export const Field=({label,options,value,onChange,...p})=>{const set=e=>onChange(e.target.value)
+ return <label>{label}{options?<select value={value||''} onChange={set} {...p}><option value="">Select</option>{options.map(o=><option key={o}>{o}</option>)}</select>:<input value={value||''} onChange={set} {...p}/>}</label>}
+export const Grid=({rows,cols})=><div className="card scroll"><table><thead><tr>{cols.map(c=><th key={c}>{c}</th>)}</tr></thead><tbody>{rows.map((r,i)=><tr key={i}>{cols.map(c=><td key={c}>{r[c]??'No data'}</td>)}</tr>)}</tbody></table></div>
+export const FARM={land:['Land (acres)',null,{type:'number',min:.1,step:.1}],soil:['Soil type',['Red soil','Black soil','Alluvial soil','Sandy soil','Laterite soil','Other']],irrigation:['Irrigation',['Rainfed','Borewell','Canal','Drip irrigation','Other']],water:['Water availability',['Plentiful','Seasonal','Scarce']],season:['Season',['Kharif','Rabi','Zaid']],previous:['Previous crops']}
+export const PLACE={state:'State',district:'District',taluk:'Taluk',village:'Village'}
