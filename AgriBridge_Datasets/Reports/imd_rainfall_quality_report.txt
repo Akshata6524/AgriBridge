@@ -1,0 +1,118 @@
+﻿AGRIBRIDGE - IMD RAINFALL DATA QUALITY REPORT
+==============================================
+
+Dataset:
+Tumakuru District Daily Area-Weighted Average Rainfall
+
+Official source:
+India Meteorological Department (IMD)
+0.25 x 0.25 degree daily gridded rainfall dataset.
+
+Source citation:
+Pai, D.S., Latha Sridhar, Rajeevan, M., Sreejith, O.P.,
+Satbhai, N.S. and Mukhopadhyay, B. (2014).
+Development of a new high spatial resolution
+(0.25 x 0.25 degree) long period (1901-2010) daily
+gridded rainfall dataset over India and its comparison
+with existing datasets over the region.
+MAUSAM, 65, 1, pp. 1-18.
+
+Geography:
+Tumakuru District, Karnataka, India.
+
+Spatial method:
+Area-weighted intersection of approximate IMD grid-cell
+footprints with the Tumakuru district boundary.
+
+For each day, rainfall was calculated as the sum of
+each selected grid-cell rainfall multiplied by its
+overlap area, divided by the total district area.
+
+Boundary:
+Karnataka_District.gpkg
+District: Tumakuru
+CRS used for area calculation: EPSG:32643
+
+Grid:
+Resolution: 0.25 x 0.25 degrees
+Grid cells intersecting district: 29
+District area: 10,603.23 km2
+Area coverage: approximately 100%
+
+Observation period:
+2015-01-01 to 2024-12-31
+
+Total daily records: 3,653
+Unique dates: 3,653
+Duplicate dates: 0
+
+Annual rainfall summary:
+Year   Days   Annual rainfall (mm)
+2015   365    1042.51
+2016   366     531.50
+2017   365     909.80
+2018   365     621.30
+2019   365     835.75
+2020   366     979.53
+2021   365    1201.14
+2022   365    1367.85
+2023   365     574.81
+2024   366     994.82
+
+Validation:
+- All ten annual NetCDF files processed successfully.
+- All selected files have matching grid coordinates.
+- Rainfall unit: mm.
+- All expected daily records are present.
+- Leap-year record counts verified for 2016, 2020 and 2024.
+- No missing grid observations in selected cells.
+- No missing district daily rainfall values.
+- No duplicate dates.
+- No negative district rainfall values.
+- Minimum and maximum area coverage are effectively 100%.
+- The 2022-2024 overlap was compared against the
+  separately extracted three-year dataset.
+- Matched dates: 1,096.
+- Maximum daily difference: 0.0 mm.
+- All overlapping daily values matched exactly.
+
+Important limitations:
+- This is district-average rainfall, not farm-level rainfall.
+- Grid-cell footprints are approximate representations
+  of the 0.25-degree grid.
+- Area-weighting is an approximation and not exact
+  spatial interpolation.
+- Ten years of observations are not sufficient to
+  establish official long-term climate normals or
+  reliable drought probabilities.
+- Do not interpret this dataset alone as proof of
+  climate trends or future rainfall.
+- Rainfall is not a direct measurement of soil moisture,
+  groundwater availability or irrigation supply.
+- Taluk and farm-level rainfall can differ from the
+  district-wide average.
+- Annual totals should not replace seasonal and
+  crop-stage rainfall analysis.
+
+Processing files:
+
+Raw:
+AgriBridge_Datasets/Raw/IMD_Rainfall/
+
+Processed:
+AgriBridge_Datasets/Processed/
+tumakuru_daily_rainfall_2015_2024.csv
+
+Processing script:
+AgriBridge_Datasets/Reports/
+extract_tumakuru_rainfall_2015_2024.py
+
+Validation:
+AgriBridge_Datasets/Reports/
+[10-year rainfall validation script]
+
+Report status:
+Ten-year rainfall extraction and validation completed.
+Dataset is suitable for further exploratory analysis
+and as a district-level historical rainfall input.
+Farm-level decisions require additional local data.

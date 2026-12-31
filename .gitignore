@@ -1,0 +1,60 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+ENV/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+
+# Node / frontend
+node_modules/
+dist/
+.vite/
+coverage/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Large raw geospatial and climate source files
+AgriBridge_Datasets/Raw/IMD_Rainfall/*.nc
+AgriBridge_Datasets/Raw/IMD_Rainfall/*.gpkg
+
+# Soil survey source PDF (retain locally; verify redistribution rights)
+AgriBridge_Datasets/Raw/Tumkur_NBSS_LUP_Soil_Report.pdf
+
+# Large raw geospatial and climate source files
+AgriBridge_Datasets/Raw/IMD_Rainfall/*.nc
+AgriBridge_Datasets/Raw/IMD_Rainfall/*.gpkg
+
+# Soil survey source PDF (retain locally; verify redistribution rights)
+AgriBridge_Datasets/Raw/Tumkur_NBSS_LUP_Soil_Report.pdf
+# Nested frontend repository metadata
+agribridge-web/.git/
+
+# Frontend dependencies and build output
+agribridge-web/node_modules/
+agribridge-web/dist/
+
+# Safety backup
+AgriBridge_Git_Safety_Backup/

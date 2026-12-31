@@ -1,0 +1,139 @@
+TUMAKURU TALUK-WISE RAINFALL ANALYSIS
+Period: 2015-2024
+Rainfall unit: mm
+
+ANNUAL RAINFALL BY TALUK
+ taluk_code        taluk_name  year  annual_rainfall_mm  rainy_days_2_5mm  heavy_rain_days_10mm  daily_records
+       1801 Chiknayakanahalli  2015          987.109474                70                    26            365
+       1801 Chiknayakanahalli  2016          433.041167                37                    10            366
+       1801 Chiknayakanahalli  2017          803.041011                59                    24            365
+       1801 Chiknayakanahalli  2018          590.089772                45                    21            365
+       1801 Chiknayakanahalli  2019          882.165746                80                    31            365
+       1801 Chiknayakanahalli  2020          862.967057                76                    26            366
+       1801 Chiknayakanahalli  2021         1284.236112                90                    42            365
+       1801 Chiknayakanahalli  2022         1283.113806                89                    41            365
+       1801 Chiknayakanahalli  2023          590.478529                51                    15            365
+       1801 Chiknayakanahalli  2024         1045.142036                83                    32            366
+       1802              Sira  2015          992.667876                73                    37            365
+       1802              Sira  2016          461.945932                39                    15            366
+       1802              Sira  2017          775.772995                58                    23            365
+       1802              Sira  2018          482.510768                42                    15            365
+       1802              Sira  2019          711.725007                58                    21            365
+       1802              Sira  2020          854.973161                67                    24            366
+       1802              Sira  2021         1036.606963                79                    32            365
+       1802              Sira  2022         1290.611768                79                    38            365
+       1802              Sira  2023          453.634254                48                     9            365
+       1802              Sira  2024          907.150099                69                    32            366
+       1803          Pavagada  2015          814.562277                73                    28            365
+       1803          Pavagada  2016          437.580363                42                     9            366
+       1803          Pavagada  2017          700.594335                60                    21            365
+       1803          Pavagada  2018          379.462345                45                     7            365
+       1803          Pavagada  2019          659.856809                57                    20            365
+       1803          Pavagada  2020          939.428182                71                    36            366
+       1803          Pavagada  2021          928.503640                82                    28            365
+       1803          Pavagada  2022          935.306916                69                    32            365
+       1803          Pavagada  2023          394.868066                43                    13            365
+       1803          Pavagada  2024          843.558804                60                    28            366
+       1804         Madhugiri  2015         1011.508527                74                    34            365
+       1804         Madhugiri  2016          518.097674                40                    13            366
+       1804         Madhugiri  2017          786.802677                54                    23            365
+       1804         Madhugiri  2018          418.664340                41                    10            365
+       1804         Madhugiri  2019          723.034483                58                    21            365
+       1804         Madhugiri  2020          887.357616                65                    24            366
+       1804         Madhugiri  2021         1119.079815                77                    35            365
+       1804         Madhugiri  2022         1268.335017                73                    38            365
+       1804         Madhugiri  2023          440.422204                42                    10            365
+       1804         Madhugiri  2024          947.979820                61                    30            366
+       1805        Koratagere  2015         1208.089063                79                    35            365
+       1805        Koratagere  2016          704.028035                50                    20            366
+       1805        Koratagere  2017          918.209688                66                    28            365
+       1805        Koratagere  2018          477.915934                44                    14            365
+       1805        Koratagere  2019          868.047192                61                    27            365
+       1805        Koratagere  2020         1082.732054                76                    36            366
+       1805        Koratagere  2021         1367.871619                76                    42            365
+       1805        Koratagere  2022         1580.954268                89                    41            365
+       1805        Koratagere  2023          641.510735                46                    15            365
+       1805        Koratagere  2024          865.202976                71                    27            366
+       1806          Tumakuru  2015         1215.771737                93                    40            365
+       1806          Tumakuru  2016          616.213800                49                    17            366
+       1806          Tumakuru  2017         1023.746773                81                    27            365
+       1806          Tumakuru  2018          700.851987                62                    26            365
+       1806          Tumakuru  2019          913.193319                77                    33            365
+       1806          Tumakuru  2020         1021.911512                75                    34            366
+       1806          Tumakuru  2021         1241.431583                97                    37            365
+       1806          Tumakuru  2022         1528.044912                95                    41            365
+       1806          Tumakuru  2023          692.105531                65                    17            365
+       1806          Tumakuru  2024          978.146722                75                    33            366
+       1807             Gubbi  2015         1146.374798                95                    32            365
+       1807             Gubbi  2016          544.478798                46                    16            366
+       1807             Gubbi  2017          967.288284                87                    27            365
+       1807             Gubbi  2018          710.795293                62                    23            365
+       1807             Gubbi  2019          897.328188                83                    25            365
+       1807             Gubbi  2020         1029.236034                79                    32            366
+       1807             Gubbi  2021         1300.901027                95                    36            365
+       1807             Gubbi  2022         1487.051570                95                    47            365
+       1807             Gubbi  2023          679.521704                61                    20            365
+       1807             Gubbi  2024         1126.620604                71                    37            366
+       1808            Tiptur  2015         1016.033652                76                    33            365
+       1808            Tiptur  2016          510.821609                51                    10            366
+       1808            Tiptur  2017          946.265381                77                    27            365
+       1808            Tiptur  2018          716.788991                56                    23            365
+       1808            Tiptur  2019         1015.934426                94                    35            365
+       1808            Tiptur  2020         1071.976792                80                    33            366
+       1808            Tiptur  2021         1301.164914               103                    39            365
+       1808            Tiptur  2022         1535.617268                93                    45            365
+       1808            Tiptur  2023          601.167138                58                    20            365
+       1808            Tiptur  2024         1120.934517                79                    37            366
+       1809        Turuvekere  2015         1095.095392                78                    31            365
+       1809        Turuvekere  2016          588.206532                54                    15            366
+       1809        Turuvekere  2017         1177.329678                98                    32            365
+       1809        Turuvekere  2018          992.845343               102                    33            365
+       1809        Turuvekere  2019         1057.201626               105                    33            365
+       1809        Turuvekere  2020         1163.575315                96                    32            366
+       1809        Turuvekere  2021         1467.016103               104                    42            365
+       1809        Turuvekere  2022         1579.612354               100                    45            365
+       1809        Turuvekere  2023          706.832088                60                    20            365
+       1809        Turuvekere  2024         1151.235208                78                    39            366
+       1810           Kunigal  2015         1096.524033                76                    34            365
+       1810           Kunigal  2016          653.046716                57                    15            366
+       1810           Kunigal  2017         1236.671310                86                    33            365
+       1810           Kunigal  2018          971.450527                90                    27            365
+       1810           Kunigal  2019          852.384195                84                    27            365
+       1810           Kunigal  2020         1076.507190                77                    31            366
+       1810           Kunigal  2021         1270.880542               100                    43            365
+       1810           Kunigal  2022         1542.748005               106                    50            365
+       1810           Kunigal  2023          728.084105                62                    20            365
+       1810           Kunigal  2024         1053.335549                76                    39            366
+
+AVERAGE ANNUAL RAINFALL BY TALUK
+taluk_name
+Turuvekere           1097.894964
+Kunigal              1048.163217
+Tumakuru              993.141788
+Gubbi                 988.959630
+Tiptur                983.670469
+Koratagere            971.456156
+Chiknayakanahalli     876.138471
+Madhugiri             812.128217
+Sira                  796.759882
+Pavagada              703.372174
+
+AVERAGE SEASONAL RAINFALL BY TALUK
+season             Post-monsoon  Pre-monsoon  Southwest monsoon     Winter
+taluk_name                                                                
+Chiknayakanahalli    264.475337   156.259542         441.875773  13.527819
+Gubbi                284.035579   198.675114         498.357608   7.891329
+Koratagere           275.175335   190.803498         500.855457   4.621867
+Kunigal              281.786440   253.078313         505.836400   7.462063
+Madhugiri            258.543352   146.651481         402.095319   4.838065
+Pavagada             214.135917   106.372321         376.651576   6.212360
+Sira                 238.015468   138.141790         415.040223   5.562401
+Tiptur               284.462672   194.226954         495.391107   9.589737
+Tumakuru             272.042712   205.003834         510.673906   5.421335
+Turuvekere           300.900799   233.237994         555.925451   7.830718
+
+LIMITATIONS
+- Taluk averages are not farm-level rainfall measurements.
+- Grid-cell overlap uses approximate 0.25-degree footprints.
+- Seasonal groups are meteorological, not crop-specific calendars.
+- Ten years are insufficient to establish official climate normals.

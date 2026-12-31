@@ -1,0 +1,77 @@
+﻿AGRI BRIDGE - DATA QUALITY REPORT
+=================================
+
+Dataset:
+Tumakuru District Crop Statistics (APY)
+
+Official source:
+https://www.data.desagri.gov.in/website/crops-apy-report-web
+
+Publisher:
+Government of India
+Department of Agriculture and Farmers Welfare
+Economics, Statistics and Evaluation Division
+(formerly DES)
+
+Geography:
+Karnataka - Tumkur (source spelling)
+
+Period:
+1997-98 to 2022-23
+
+Dataset summary:
+- Records: 8,034
+- Crop names: 60
+- Years: 26
+- Crop-season combinations: 103
+- Non-missing values: 4,112
+- Missing values: 3,922
+- Duplicate keys: 0
+- Negative values: 0
+- Zero values: 22
+
+Validation:
+- 1,304 matched tonne-based area, production and yield records.
+- Maximum yield calculation difference: 0.005 tonne/hectare.
+- Average difference: approximately 0.002225 tonne/hectare.
+- Differences are consistent with two-decimal rounding.
+
+Source-confirmed unusual observations:
+1. Coconut, 2020-21:
+   Production: 1,312,368 nuts
+   Yield: 7.34 nuts/hectare
+   Status: Source value confirmed; critical anomaly flag.
+
+2. Arecanut, 2022-23:
+   Production: 541,626 tonnes
+   Yield: 6.30 tonnes/hectare
+   Status: Source value confirmed; unusual trend flag.
+
+3. Early Arecanut records:
+   Repeated yields of 1.23 and 5.66 tonnes/hectare.
+   Status: Requires further investigation.
+
+Handling rules:
+- Never replace missing values with zero.
+- Preserve source observations.
+- Keep tonnes, nuts and bales as separate units.
+- Exclude flagged observations from affected trend calculations
+  until their reliability is established.
+- Do not interpret district-level historical statistics as
+  farm-level suitability or guaranteed yield.
+
+Geographic limitation:
+The source uses the historical district name Tumkur.
+Historical administrative boundaries must be checked before
+assuming every year represents the same geographic area.
+
+Dataset files:
+Raw:
+AgriBridge_Datasets/Raw/horizontal_crop_vertical_year_report.xls
+
+Processed:
+AgriBridge_Datasets/Processed/tumakuru_crop_statistics.csv
+
+Report status:
+Initial structural and internal consistency validation completed.
+Not yet approved as a fully verified training dataset.

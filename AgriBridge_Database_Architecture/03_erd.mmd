@@ -1,0 +1,167 @@
+erDiagram
+  DISTRICTS ||--o{ TALUKS : contains
+  AGRO_CLIMATIC_ZONES ||--o{ TALUKS : classifies
+  TALUKS ||--o{ VILLAGES : contains
+  FARMERS ||--o{ FARMS : owns
+  VILLAGES ||--o{ FARMS : locates
+  FARMERS ||--o{ FARMER_CONSENTS : grants
+  FARMS ||--o{ SOIL_SAMPLES : has
+  SOIL_SAMPLES ||--o{ SOIL_MEASUREMENTS : contains
+  TALUKS ||--o{ WEATHER_OBSERVATIONS : aggregates
+  TALUKS ||--o{ GROUNDWATER_ASSESSMENTS : assessed
+  FARMS ||--o{ FARM_WATER_SOURCES : uses
+  FARMS ||--o{ SATELLITE_OBSERVATIONS : observed
+  CROPS ||--o{ CROP_VARIETIES : has
+  CROPS ||--o{ CROP_REQUIREMENTS : requires
+  CROPS ||--o{ SUITABILITY_RULES : evaluated_by
+  FARMS ||--o{ CULTIVATION_RECORDS : cultivates
+  CROPS ||--o{ CULTIVATION_RECORDS : crop
+  CULTIVATION_RECORDS ||--o{ YIELD_OBSERVATIONS : produces
+  MARKETS ||--o{ MARKET_PRICE_OBSERVATIONS : reports
+  CROPS ||--o{ MARKET_PRICE_OBSERVATIONS : commodity
+  CULTIVATION_RECORDS ||--o{ CULTIVATION_COSTS : incurs
+  COST_CATEGORIES ||--o{ CULTIVATION_COSTS : categorizes
+  FARMS ||--o{ RECOMMENDATION_RUNS : receives
+  RECOMMENDATION_RUNS ||--o{ RECOMMENDATION_ITEMS : ranks
+  CROPS ||--o{ RECOMMENDATION_ITEMS : recommended
+  MODEL_VERSIONS ||--o{ RECOMMENDATION_RUNS : powers
+  RECOMMENDATION_RUNS ||--o{ FARMER_FEEDBACK : receives
+  CULTIVATION_RECORDS ||--o{ HARVEST_OUTCOMES : realizes
+  DATA_SOURCES ||--o{ DATA_IMPORT_BATCHES : imports
+  DATA_SOURCES ||--o{ SOIL_SAMPLES : supports
+  DATA_SOURCES ||--o{ WEATHER_OBSERVATIONS : supports
+  DATA_SOURCES ||--o{ CROP_REQUIREMENTS : supports
+  DATA_SOURCES ||--o{ MARKET_PRICE_OBSERVATIONS : supports
+
+  DISTRICTS {
+    uuid id PK
+    text name
+    text state_name
+  }
+  TALUKS {
+    uuid id PK
+    uuid district_id FK
+    text name
+    uuid agro_climatic_zone_id FK
+  }
+  VILLAGES {
+    uuid id PK
+    uuid taluk_id FK
+    text village_name
+    text hobli_name
+  }
+  FARMERS {
+    uuid id PK
+    uuid auth_user_id
+    text display_name
+  }
+  FARMS {
+    uuid id PK
+    uuid farmer_id FK
+    uuid village_id FK
+    numeric area_ha
+    jsonb boundary_geojson
+  }
+  SOIL_SAMPLES {
+    uuid id PK
+    uuid farm_id FK
+    date sampled_on
+    text laboratory_name
+  }
+  SOIL_MEASUREMENTS {
+    uuid id PK
+    uuid soil_sample_id FK
+    text parameter_code
+    numeric value_numeric
+    text unit
+  }
+  WEATHER_OBSERVATIONS {
+    uuid id PK
+    uuid taluk_id FK
+    timestamptz observed_at
+    text variable_code
+    numeric value_numeric
+    text unit
+  }
+  GROUNDWATER_ASSESSMENTS {
+    uuid id PK
+    uuid taluk_id FK
+    int assessment_year
+    text category
+  }
+  CROPS {
+    uuid id PK
+    text crop_name
+    text lifecycle_type
+  }
+  CROP_VARIETIES {
+    uuid id PK
+    uuid crop_id FK
+    text variety_name
+  }
+  CROP_REQUIREMENTS {
+    uuid id PK
+    uuid crop_id FK
+    text parameter_code
+    numeric min_value
+    numeric max_value
+    text unit
+    uuid source_id FK
+  }
+  SUITABILITY_RULES {
+    uuid id PK
+    uuid crop_id FK
+    text rule_code
+    jsonb threshold_json
+    text severity
+  }
+  CULTIVATION_RECORDS {
+    uuid id PK
+    uuid farm_id FK
+    uuid crop_id FK
+    date sowing_date
+  }
+  YIELD_OBSERVATIONS {
+    uuid id PK
+    uuid cultivation_record_id FK
+    numeric total_production
+    text production_unit
+  }
+  MARKETS {
+    uuid id PK
+    text market_name
+    text district_name
+  }
+  MARKET_PRICE_OBSERVATIONS {
+    uuid id PK
+    uuid market_id FK
+    uuid crop_id FK
+    date observed_on
+    numeric modal_price
+    text price_unit
+  }
+  RECOMMENDATION_RUNS {
+    uuid id PK
+    uuid farm_id FK
+    uuid model_version_id FK
+    jsonb input_snapshot
+  }
+  RECOMMENDATION_ITEMS {
+    uuid id PK
+    uuid recommendation_run_id FK
+    uuid crop_id FK
+    int rank_position
+    text eligibility_status
+  }
+  DATA_SOURCES {
+    uuid id PK
+    text organization
+    text dataset_name
+    text verification_status
+  }
+  DATA_IMPORT_BATCHES {
+    uuid id PK
+    uuid source_id FK
+    text file_name
+    text status
+  }

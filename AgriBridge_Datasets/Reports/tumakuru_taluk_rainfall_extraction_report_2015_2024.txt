@@ -1,0 +1,45 @@
+TUMAKURU TALUK-WISE IMD RAINFALL EXTRACTION REPORT
+=======================================================
+Source: IMD 0.25-degree daily gridded rainfall
+Period: 2015-01-01 to 2024-12-31
+Boundary: Karnataka_Taluk.gpkg
+District code: 18
+Taluks extracted: 10
+Spatial method: area-weighted grid-cell intersection
+Area CRS: EPSG:32643
+Grid-cell footprint: approximate 0.25-degree cells
+
+GRID COVERAGE:
+            taluk taluk_code  grid_cells  taluk_area_km2  grid_coverage_pct
+Chiknayakanahalli       1801           7     1127.556050              100.0
+             Sira       1802           6     1552.711995              100.0
+         Pavagada       1803           6     1365.078842              100.0
+        Madhugiri       1804           6     1114.443469              100.0
+       Koratagere       1805           4      647.890037              100.0
+         Tumakuru       1806           5     1028.281465              100.0
+            Gubbi       1807           6     1221.345114              100.0
+           Tiptur       1808           5      784.054006              100.0
+       Turuvekere       1809           5      779.235132              100.0
+          Kunigal       1810           6      982.635842              100.0
+
+DATA SUMMARY:
+       taluk_name  records first_date  last_date  annual_period_mean_daily_rainfall_mm  minimum_coverage_pct
+Chiknayakanahalli     3653 2015-01-01 2024-12-31                              2.398408                 100.0
+            Gubbi     3653 2015-01-01 2024-12-31                              2.707253                 100.0
+       Koratagere     3653 2015-01-01 2024-12-31                              2.659338                 100.0
+          Kunigal     3653 2015-01-01 2024-12-31                              2.869322                 100.0
+        Madhugiri     3653 2015-01-01 2024-12-31                              2.223182                 100.0
+         Pavagada     3653 2015-01-01 2024-12-31                              1.925464                 100.0
+             Sira     3653 2015-01-01 2024-12-31                              2.181111                 100.0
+           Tiptur     3653 2015-01-01 2024-12-31                              2.692774                 100.0
+         Tumakuru     3653 2015-01-01 2024-12-31                              2.718702                 100.0
+       Turuvekere     3653 2015-01-01 2024-12-31                              3.005461                 100.0
+
+Total records: 36530
+Unique date/taluk combinations: 36530
+Missing rainfall values: 0
+Negative rainfall values: 0
+
+Limitation: These are taluk-wide area-weighted averages,
+not farm-level or village-level rainfall measurements.
+Grid-cell footprints are approximate representations.

@@ -1,0 +1,32 @@
+TUMAKURU RAINY DAYS AND DRY SPELL ANALYSIS
+================================================
+Period: 2015-2024
+Dry day: district-average daily rainfall below 2.5 mm.
+Rainy day: district-average daily rainfall at least 2.5 mm.
+These are district-average indicators, not station-level classifications.
+
+ANNUAL RESULTS
+ year  total_days  rainy_days_ge_2_5mm  rainy_days_ge_10mm  dry_days_lt_2_5mm  longest_dry_spell_days
+ 2015         365                   96                  32                269                      59
+ 2016         366                   49                  12                317                     106
+ 2017         365                   83                  24                282                      53
+ 2018         365                   63                  18                302                      74
+ 2019         365                   83                  21                282                      66
+ 2020         366                   90                  28                276                      83
+ 2021         365                  101                  38                264                      50
+ 2022         365                   94                  40                271                      80
+ 2023         365                   62                  13                303                      75
+ 2024         366                   83                  33                283                     127
+
+SOUTHWEST MONSOON RESULTS (JUNE-SEPTEMBER)
+ year  monsoon_days  rainy_days_ge_2_5mm  dry_days_lt_2_5mm  longest_dry_spell_days
+ 2015           122                   41                 81                      18
+ 2016           122                   36                 86                      25
+ 2017           122                   43                 79                      12
+ 2018           122                   32                 90                      20
+ 2019           122                   42                 80                      19
+ 2020           122                   54                 68                      12
+ 2021           122                   37                 85                      12
+ 2022           122                   50                 72                      15
+ 2023           122                   36                 86                      23
+ 2024           122                   42                 80                      13

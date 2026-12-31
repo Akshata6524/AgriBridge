@@ -1,0 +1,66 @@
+table,column,data_type,constraint_or_unit,description
+districts,id,uuid,PK,Internal district identifier
+districts,name,text,Required,Official district name
+districts,official_code,text,Optional,Official administrative code; source must be recorded
+taluks,district_id,uuid,FK -> districts.id,Parent district
+taluks,name,text,Required,Taluk name from dated official source
+taluks,agro_climatic_zone_id,uuid,FK -> agro_climatic_zones.id,Zone classification; retain source and validity dates
+villages,taluk_id,uuid,FK -> taluks.id,Parent taluk
+villages,village_name,text,Required,Official village name
+villages,hobli_name,text,Optional,Hobli name if verified
+farmers,auth_user_id,uuid,"Unique, optional",Maps to authentication identity; configure Supabase FK if desired
+farmers,phone_number,text,"Optional, personal data",Collect only if needed; restrict access
+farmer_consents,purpose_code,text,Required,Specific purpose for data processing
+farmer_consents,notice_version,text,Required,Version of privacy notice presented
+farmer_consents,consent_status,text,Required,granted / withdrawn / not_required / pending
+farms,farmer_id,uuid,FK -> farmers.id,Farm owner
+farms,village_id,uuid,FK -> villages.id,Approximate administrative location
+farms,area_ha,numeric,"Required, ha",Farm area in hectares
+farms,boundary_geojson,jsonb,Optional,GeoJSON boundary; validate CRS and geometry
+data_sources,organization,text,Required,Publishing organization
+data_sources,dataset_name,text,Required,Exact source dataset name
+data_sources,verification_status,text,Required,Unverified through verified/restricted/unavailable
+data_import_batches,row_count,bigint,Optional,"Actual imported row count, never estimated"
+soil_samples,sampled_on,date,Required,Actual sample collection date
+soil_samples,depth_top_cm,numeric,"Optional, cm",Top depth of soil sample
+soil_samples,depth_bottom_cm,numeric,"Optional, cm",Bottom depth of soil sample
+soil_measurements,parameter_code,text,Required,"Examples: PH, OC, N, P, K, EC; define controlled vocabulary"
+soil_measurements,value_numeric,numeric,Optional,Numeric result; preserve original report value
+soil_measurements,unit,text,Required,"Exact lab/source unit, e.g. mg/kg; do not assume"
+weather_observations,observed_at,timestamptz,Required,Observation timestamp or period anchor
+weather_observations,variable_code,text,Required,"RAIN, TMAX, TMIN, RH, WIND etc. controlled vocabulary"
+weather_observations,value_numeric,numeric,Required,Observed or derived value
+weather_observations,unit,text,Required,"Examples: mm, degC, percent"
+weather_observations,spatial_resolution,text,Required,"Station, grid, taluk_aggregate, village_aggregate, farm_estimate"
+groundwater_assessments,assessment_year,integer,Required,"Assessment year, not import year"
+groundwater_assessments,category,text,Required,safe / semi_critical / critical / over_exploited / etc.
+farm_water_sources,available_volume_m3_per_season,numeric,"Optional, m3",Farm-reported or measured seasonal water availability
+satellite_observations,platform,text,Required,"Sentinel-1, Sentinel-2, etc."
+satellite_observations,acquired_on,timestamptz,Required,Satellite acquisition date/time
+satellite_observations,feature_code,text,Required,"NDVI, NDMI, VV, VH etc."
+satellite_observations,feature_value,numeric,Optional,Derived feature; preserve algorithm version
+crops,crop_name,text,Required,Canonical crop name
+crop_varieties,duration_days_min,integer,"Optional, days",Evidence-backed crop/variety duration range
+crop_requirements,parameter_code,text,Required,Requirement parameter and unit
+crop_requirements,min_value/max_value,numeric,"Optional, parameter-specific",Only populate from reviewed evidence
+crop_requirements,source_id,uuid,FK -> data_sources.id,Mandatory evidence source
+suitability_rules,threshold_json,jsonb,Required,Machine-readable threshold with units/logic
+suitability_rules,severity,text,Required,hard_exclusion / major_limitation / moderate_limitation / preference
+cultivation_records,sowing_date,date,Optional,Actual sowing/planting date
+cultivation_records,planting_area_ha,numeric,"Optional, ha",Area planted to this crop
+yield_observations,total_production,numeric,Required,Production quantity
+yield_observations,production_unit,text,Required,"kg, quintal, tonne etc."
+yield_observations,yield_per_ha,numeric,"Optional, unit/ha",Derived only when numerator and harvested area are known
+market_price_observations,modal_price,numeric,Optional,Source-reported modal price
+market_price_observations,price_unit,text,Required,e.g. INR/quintal; preserve source unit
+market_price_observations,price_type,text,Required,wholesale / farm_gate / retail / unknown
+cultivation_costs,amount_inr,numeric,"Required, INR",Observed or estimated cost amount
+cultivation_costs,cost_basis,text,Required,whole_farm / per_ha / per_acre / etc.
+recommendation_runs,input_snapshot,jsonb,Required,Immutable snapshot of inputs used
+recommendation_runs,rule_version,text,Optional,Exact ruleset version
+recommendation_items,eligibility_status,text,Required,eligible / conditional / excluded / insufficient_evidence
+recommendation_items,suitability_score,numeric,Optional,Only populate when scoring method is defined
+recommendation_items,explanation_json,jsonb,Required,"Reasons, evidence, constraints and caveats"
+model_versions,metrics_json,jsonb,Required,Validation metrics and protocol; empty until measured
+farmer_feedback,rating,integer,"Optional, 1–5","User feedback, not verified ground truth"
+harvest_outcomes,verification_status,text,Required,Unverified through expert/document verified
